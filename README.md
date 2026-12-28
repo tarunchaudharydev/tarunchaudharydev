@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # Open Source Contributions
 
@@ -63,7 +63,8 @@
 
 Official society platform built for events management, announcements, and member engagement.
 
-**Tech Stack**  
+**Tech Stack**
+
 `Next.js` `TypeScript` `Tailwind CSS`
 
 <a href="https://techtronicaglau.vercel.app/">
@@ -80,7 +81,8 @@ Official society platform built for events management, announcements, and member
 
 Active upstream contributions focused on frontend stability, component behavior, and framework optimization.
 
-**Tech Stack**  
+**Tech Stack**
+
 `React` `TypeScript` `Python`
 
 <a href="https://github.com/apache/superset/pull/44833">
@@ -95,17 +97,18 @@ Active upstream contributions focused on frontend stability, component behavior,
 
 <td width="50%" valign="top">
 
-### Smart Bus System Dashboard
+### Riven Labs – AI Timetable Generator
 
-<img src="https://img.shields.io/badge/Web_Dashboard-React-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Powered-Smart_Timetable-8B5CF6?style=for-the-badge"/>
 
-Real-time monitoring interface for tracking bus routes, user authentication logs, and status updates.
+An AI-powered timetable generation platform designed to simplify academic scheduling through intelligent timetable creation and automated planning.
 
-**Tech Stack**  
-`React` `Tailwind CSS` `Firebase`
+**Tech Stack**
 
-<a href="https://login-30a46.web.app/">
-<img src="https://img.shields.io/badge/Live_Demo-0A66C2?style=for-the-badge&logo=firebase&logoColor=white"/>
+`[Add Technologies]`
+
+<a href="[ADD_RIVEN_LABS_PROJECT_URL]">
+<img src="https://img.shields.io/badge/View_Project-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </td>
@@ -129,23 +132,7 @@ Software engineering projects spanning web applications, developer tooling, and 
 
 ---
 
-# Development Analytics
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 30 September 2026 - To: 31 October 2026
-
-Total Time: 23 hrs 40 mins
-
-Other        19 hrs 11 mins        ███████████▒░░░░░░░░░░░░░   44.77 %
-TypeScript   10 hrs 20 mins        ██████░░░░░░░░░░░░░░░░░░░   24.13 %
-Markdown     4 hrs 15 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.93 %
-Java         3 hrs 10 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 %
-Python       1 hr 54 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 %
-```
-
-<!--END_SECTION:waka-->
+# GitHub Statistics
 
 <br>
 
